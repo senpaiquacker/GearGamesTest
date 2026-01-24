@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a33d08afb99f154eaaa1cd4dcb1a92a, type: 3}
+  m_Name: New Match Status Lookup Table
+  m_EditorClassIdentifier: 
+  pairs:
+  - result: 0
+    Icon: {fileID: 21300000, guid: bc74a5233e194d242ad403b7edd66e92, type: 3}
+  - result: 1
+    Icon: {fileID: 21300000, guid: bc74a5233e194d242ad403b7edd66e92, type: 3}
+  - result: 2
+    Icon: {fileID: 21300000, guid: bc74a5233e194d242ad403b7edd66e92, type: 3}
